@@ -8,11 +8,11 @@ I turn operational and financial data into reporting that helps teams understand
 
 Each project starts with the business question and three findings. Technical methods, validation and the editable report are one click further.
 
-| Project | Decision it supports | Case study |
+| Project | Decision it supports | Explore |
 | --- | --- | --- |
 | **VelaCare** | Which healthcare facilities need follow-up when network totals look on target? | [Findings and dashboard](https://github.com/mostafa-laaouichir/velacare#executive-summary) |
-| **Bookstore Insights** | How should a sales review connect budget gaps, seasonal demand and stock exceptions? | [Findings and dashboard](https://github.com/mostafa-laaouichir/bookstore-insights#executive-summary) |
-| **Press Distribution Insights** | Is revenue growth accompanied by efficient circulation and interpretable comparisons? | [Findings and dashboard](https://github.com/mostafa-laaouichir/press-distribution-insights#executive-summary) |
+| **FolioPulse** | How should a sales review connect budget gaps, seasonal demand and stock exceptions? | [Findings and dashboard](https://github.com/mostafa-laaouichir/foliopulse#executive-summary) |
+| **CircuLens** | Is revenue growth accompanied by efficient circulation and interpretable comparisons? | [Findings and dashboard](https://github.com/mostafa-laaouichir/circulens#executive-summary) |
 | **Capital Atlas** | What changes when investment is read alongside depreciation, capital stock and economic contribution? | [Findings and dashboard](https://github.com/mostafa-laaouichir/capital-atlas#executive-summary) |
 
 ## How I approach an analysis
@@ -23,6 +23,6 @@ Each project starts with the business question and three findings. Technical met
 
 **Tools:** SQL Server · Power Query · Power BI · DAX · Python · HTML/CSS/JavaScript.
 
-The healthcare, bookstore and press projects use synthetic commercial/operational data for public demonstration. Capital Atlas uses public FAOSTAT data. The repositories distinguish the original engineering workflow from each portable portfolio edition.
+Each repository includes the business context, findings and recommended actions, with separate links to data preparation, model structure, validation and source documentation.
 
 [LinkedIn](https://www.linkedin.com/in/mostafa-laaouichir-09b691268/)
